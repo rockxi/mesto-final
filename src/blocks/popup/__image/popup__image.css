@@ -1,0 +1,6 @@
+.popup__image {
+  max-height: 75dvh;
+  max-width: 75vw;
+  object-fit: contain;
+  display: block;
+}
